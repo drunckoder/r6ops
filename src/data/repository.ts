@@ -1,5 +1,5 @@
 import {Item} from "@/model/Item";
-import r6operators, {Operator} from "r6operators";
+import r6operators, {Operator} from "@zerobertoo/r6operators";
 import {Operators} from "@/data/operators";
 
 export class Repository {
@@ -24,7 +24,8 @@ export class Repository {
 
         for (const operator of source) {
             try {
-                operator.icon = (r6operators as Record<string, Operator>)[operator.name.toLowerCase()].toSVG();
+                const key = operator.name.toLowerCase().replace(/\s+/g, '_');
+                operator.icon = (r6operators as Record<string, Operator>)[key].toSVG();
             } catch (e) {
                 console.log(`Operator ${operator.name} not found`);
                 console.log(e);

@@ -6,7 +6,7 @@ Hosted at [https://drunckoder.github.io/r6ops/](https://drunckoder.github.io/r6o
 
 ## Credits
 
-- [@marcopixel/r6operators](https://github.com/marcopixel/r6operators/) - SVG icons of operators
+- [@zerobertoo/r6operators](https://github.com/zerobertoo/r6operators/) - SVG icons of operators
 
 ## Copyright Notice
 

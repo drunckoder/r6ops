@@ -1,4 +1,4 @@
-import r6operators from "r6operators";
+import r6operators from "@zerobertoo/r6operators";
 import { Operators } from "@/data/operators";
 export class Repository {
     static attackers = [];
@@ -17,7 +17,8 @@ export class Repository {
         }
         for (const operator of source) {
             try {
-                operator.icon = r6operators[operator.name.toLowerCase()].toSVG();
+                const key = operator.name.toLowerCase().replace(/\s+/g, '_');
+                operator.icon = r6operators[key].toSVG();
             }
             catch (e) {
                 console.log(`Operator ${operator.name} not found`);
